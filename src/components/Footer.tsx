@@ -37,6 +37,7 @@ const Footer = () => {
             <span className="hidden md:inline">•</span>
             <a href="/cookie-policy" className="hover:text-white transition-colors">Cookie Policy</a>
             <a href="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</a>
+            <a href="https://www.ncei.fr" className="hover:text-white transition-colors">Site créé par NCEI</a>
           </div>
         </div>
       </div>
